@@ -11,6 +11,6 @@
         public User? User { get; set; }
         public WorkoutPlan? WorkoutPlan { get; set; }
         //Navigation property for the many-to-many relationship with Exercise through TrainingExercise
-        public ICollection<TrainingExercise>? TrainingExercises { get; set; } = new List<TrainingExercise>();
+        public ICollection<TrainingExercise> TrainingExercises { get; set; } = new List<TrainingExercise>();
     }
 }

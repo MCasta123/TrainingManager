@@ -9,6 +9,6 @@
         public string? UserId { get; set; }
         //Navigation properties
         public User? User { get; set; }
-        public ICollection<Training>? Trainings { get; set; }=new List<Training>();
+        public ICollection<Training> Trainings { get; set; }=new List<Training>();
     }
 }

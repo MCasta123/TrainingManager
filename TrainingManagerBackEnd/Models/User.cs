@@ -7,9 +7,9 @@ namespace TrainingManager.Models
         public DateTime RegistrationDate { get; set; }
 
         //Navigation properties
-        public ICollection<WorkoutPlan>? WorkoutPlans { get; set; } =new List<WorkoutPlan>();
+        public ICollection<WorkoutPlan> WorkoutPlans { get; set; } =new List<WorkoutPlan>();
 
-        public ICollection<Training>? Trainings { get; set; }= new List<Training>();
-        public ICollection<Exercise>? Exercises { get; set; } = new List<Exercise>();
+        public ICollection<Training> Trainings { get; set; }= new List<Training>();
+        public ICollection<Exercise> Exercises { get; set; } = new List<Exercise>();
     }
 }
