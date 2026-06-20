@@ -1,4 +1,4 @@
-namespce TrainingManagerBackEnd.Models
+namespace TrainingManagerBackEnd.Models
 {
 	public class TrainingExercise
 	{
@@ -14,5 +14,5 @@ namespce TrainingManagerBackEnd.Models
 
 		public int ExerciseId { get; set; }
 		public Exercise Exercise { get; set; }
-}
+	}
 }

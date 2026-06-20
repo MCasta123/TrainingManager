@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Identity;
 
-namespace TrainingManager.Models
+namespace TrainingManagerBackEnd.Models
 {
     public class User : IdentityUser
     {
